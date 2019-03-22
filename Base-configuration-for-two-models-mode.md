@@ -13,6 +13,9 @@ public class Order
        //Foreign key
        public int ProductId { get; set; }
        public DateTime Date { get; set; }
+
+       //Navigation property
+       public Product Product { get; set; }
     }
 ```
 
