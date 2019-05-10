@@ -1,6 +1,5 @@
 From past pages you should have seen that all operations (add, edit, delete) returns object `OperationResult`.
-It has three field: `bool Success`, `string Message` and `object rowid`. It used in predefined functions in JqGrid. And this object has implicit conversion from bool. It returns this object with Success as bool value and empty message.
-Parameter rowid used in add operation. It contains id of newly created object for rowid in the Grid.
+It has three field: `bool Success` and `string Message`. It used in predefined functions in JqGrid. And this object has implicit conversion from bool. It returns this object with Success as bool value and empty message.
 
 After operation completed `JqGridResult` returns JSON object of `OperationResult`.
 Simple JqGrid has predefined JavaScript functions for automaticaly process this result.
