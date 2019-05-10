@@ -40,6 +40,7 @@ And now JqGrid can load, add, update, delete data.
 
 Constructor required only repository. But it also have optional parameters:
  * Func<TModel, OperationResult> addFunc - set custom function for add operation
+ * Func<TModel, TKey> getIdFunc - set custom function for getting Id from data model (it used for returning rowid for added row in add operation)
  * Func<TModel, OperationResult> editFunc - set custom function for edit operation
  * Func<TKey, OperationResult> delFunc - set custom function for delete operation
  * SharpRepository.ISpecification<TModel> specification - used when fetching data from Repository (it can contains for example Include operation or special selector). Please read about it on documentation for SharpRepository.
