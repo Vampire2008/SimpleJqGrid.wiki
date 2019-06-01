@@ -12,6 +12,7 @@ But in this variant only allowed read operation. If you tried for example add yo
 
 Operation is optional properties of constuctor:
  * Func<TModel, OperationResult> addFunc - set function for add operation
+ * Func<TModel, Tkey> getIdFunc - set function for getting Id of row after add operation
  * Func<IEnumerable<TModel>, TKey, TModel> findFunc - required to find original object in collection before edit
  * Func<TModel, OperationResult> editFunc - set function for edit operation
  * Func<TKey, OperationResult> delFunc - set function for delete operation
@@ -27,6 +28,7 @@ public ActionResult Grid()
             ctx.SaveChanges();
             return true;
         },
+        getIdFunc: 0 => o.Id,
         findFunc: (c,k) => c.Single(o => o.Id == k),
         editFunc: o => {
             if (ctx.Entry(o) == EnityState.Detached)
