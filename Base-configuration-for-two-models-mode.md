@@ -1,4 +1,4 @@
-In this mode we use two models. One for store data (for example in Entity Framework) and second for displying row in JqGrid.
+In this mode we use two models. One for store data (for example in Entity Framework) and second for displaying row in JqGrid.
 
 First create data model.
 ```csharp
