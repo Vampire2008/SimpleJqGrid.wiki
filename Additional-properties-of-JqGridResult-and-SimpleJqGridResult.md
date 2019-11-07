@@ -1,4 +1,4 @@
-`JqGridResult` and `SimpleJqGridResult` object instance has additional parametes that can be setted while object creation or after.
+`JqGridResult` and `SimpleJqGridResult` object instance has additional properties that can be setted while object creation or after.
 
 ### IsPagingEnabled
 Type: `bool`
