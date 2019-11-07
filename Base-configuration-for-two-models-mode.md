@@ -19,7 +19,7 @@ public class Order
     }
 ```
 
-Row model creates on rules of Lib.Web.Mvc.JqGridFork and inherits interface 'IJqGridRow<TModel,TKey>' or 'IJqGridRow<TModel>` (this is 'IJqGridRow<TModel,int>').
+Row model creates on rules of Lib.Web.Mvc.JqGridFork and implements interface 'IJqGridRow<TModel,TKey>' or 'IJqGridRow<TModel>` (this is 'IJqGridRow<TModel,int>').
 Interface have following definition:
 ```csharp
 public interface IJqGridRow<T, TKey>
